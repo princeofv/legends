@@ -1,0 +1,22 @@
+{
+  "name": "legends-reforged",
+  "version": "1.0.0",
+  "description": "Legends Reforged - 3D Action RPG with Real-time Multiplayer",
+  "scripts": {
+    "server:dev": "cd server && npm run dev",
+    "server:build": "cd server && npm run build",
+    "server:start": "cd server && npm run start"
+  },
+  "keywords": [
+    "cocos-creator",
+    "game",
+    "rpg",
+    "3d",
+    "multiplayer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "socket.io-client": "^4.7.2"
+  }
+}
